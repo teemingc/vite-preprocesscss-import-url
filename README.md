@@ -11,4 +11,4 @@ Prints `url(./image.png)`. Expected `url(./lib/image.png)`, because the CSS is r
 
 `node repro-lcss.mjs` shows the same with `css.transformer: 'lightningcss'`.
 
-`npx vite build` imports `src/a.css` from `src/main.js` and emits a correctly resolved asset URL in `dist/assets/*.css`.
+`npx vite build` imports `src/a.css` from `src/main.js` and resolves the image correctly (it is inlined as a data URI in `dist/assets/*.css`).
